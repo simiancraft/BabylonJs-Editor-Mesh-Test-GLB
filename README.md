@@ -51,7 +51,7 @@ this..kinda works.
 2. `Project` > `New Project...`
 3. Drag in the `solar_system.glb` file
 4. Export Project Template
-5. `yarn install && yarn build && yarn run webserver`
+5. `cd web-project && bun install && bun run build && bun run webserver`
 
 ![image|690x309](https://discourse-cloud-file-uploads.s3.dualstack.us-west-2.amazonaws.com/standard10/uploads/babylonjs/original/2X/6/6f943a8febeac1956e592451a85804b6306615ea.png) 
 - No textures
